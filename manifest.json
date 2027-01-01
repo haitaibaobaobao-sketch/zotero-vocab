@@ -1,0 +1,19 @@
+{
+	"manifest_version": 2,
+	"name": "Zotero 生词本",
+	"version": "1.0.0",
+	"description": "读文献时划词记生词，自动查中文释义；生词本里按记忆曲线复习背诵。",
+	"homepage_url": "https://github.com/haitaibaobaobao-sketch/zotero-vocab",
+	"author": "小猫Lolita日记",
+	"icons": {
+		"48": "icon.png",
+		"96": "icon.png"
+	},
+	"applications": {
+		"zotero": {
+			"id": "zotero-vocab@haitaibaobaobao-sketch.github.io",
+			"strict_min_version": "7.0",
+			"strict_max_version": "11.*"
+		}
+	}
+}
