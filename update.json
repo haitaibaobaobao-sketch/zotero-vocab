@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "zotero-vocab@haitaibaobaobao-sketch.github.io": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/haitaibaobaobao-sketch/zotero-vocab/releases/download/v1.0.0/zotero-vocab-1.0.0.xpi",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "7.0",
+              "strict_max_version": "11.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
